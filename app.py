@@ -1,8 +1,6 @@
 """
 Fraud Email Detection - Streamlit App
 =======================================
-Isse chalane ke liye terminal mein type karo:
-    streamlit run app.py
 """
 
 import streamlit as st
@@ -70,11 +68,11 @@ if st.button("Check Email"):
         label, confidence = predict_email(email_input)
 
         if label == "FRAUD":
-            st.error(f"⚠️ FRAUD DETECTED ({confidence:.1f}% confidence)")
+            st.error(f"⚠️ FRAUD DETECTED ")
         else:
-            st.success(f"✅ GENUINE EMAIL ({confidence:.1f}% confidence)")
+            st.success(f"✅ GENUINE EMAIL ")
 
-        st.progress(int(confidence))
+        # st.progress(int(confidence))
 
 with st.sidebar:
     st.header("ℹ️ About")
